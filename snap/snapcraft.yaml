@@ -5,6 +5,7 @@ summary: Load a default bitstream to fpga device on boot
 description: |
   This snap application connects with fpgad to load a bitstream to the fpga0 device.
   The contained bitstream is a fan controller for the K*26* series of Xilinx boards.
+icon: snap/assets/icon.svg
 grade: devel
 confinement: strict
 plugs:
